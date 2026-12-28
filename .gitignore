@@ -1,0 +1,13 @@
+# Original Torodo dataset and local processing artifacts
+images/
+annotations.csv
+gold_labels.csv
+task3_kit/
+torodo-ai-machine-learning-task-3*.zip
+label_quality_failed.ipynb
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env

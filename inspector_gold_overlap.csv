@@ -1,0 +1,4 @@
+inspector,matching_gold_patches_labelled,correct,accuracy
+A,6,6,1.0
+B,5,4,0.8
+C,3,3,1.0

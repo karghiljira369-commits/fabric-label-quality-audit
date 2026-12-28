@@ -1,0 +1,11 @@
+image_id,labels_given,final_label,reason
+patch_0006,A=broken_end;B=slub;C=,slub,Visual review: Short bright horizontal streak; no dark vertical warp gap.
+patch_0128,A=slub;B=broken_end;C=,broken_end,Visual review: Thin continuous dark vertical warp line at left.
+patch_0174,A=hole;B=stain;C=ok,stain,Visual review: Diffuse dark area at right-middle with visible weave; not a black tear.
+patch_0275,A=hole;B=stain;C=stain,hole,Visual review: Compact black vertically elongated opening with abrupt boundary.
+patch_0027,A=stain;B=ok;C=,stain,"Visual review: Very faint soft localized shading rather than a sharp hole; borderline, retain stain under the any-visible-stain rule."
+patch_0431,A=stain;B=;C=hole,hole,Visual review: Very dark irregular opening in upper area.
+patch_0337,A=slub;B=;C=stain,stain,Batch 7 paper-entry rule: shift A one row down within batch; corrected house label stain. Visual review: Localized diffuse dark blob in right-center; confirmed at increased display contrast.
+patch_0340,A=hole;B=;C=broken_end,broken_end,"Batch 7 paper-entry rule: shift A one row down within batch; corrected house label broken_end. Visual review: Faint narrow dark vertical line visible with contrast, not a round opening."
+patch_0362,A=stain;B=;C=slub,slub,Batch 8 paper-entry rule: shift A one row down within batch; corrected house label slub. Visual review: Small bright horizontal strip left of center visible with contrast.
+patch_0391,A=hole;B=;C=slub,slub,"Batch 8 paper-entry rule: shift A one row down within batch; corrected house label slub. Visual review: Small bright horizontal streak in upper-middle, not a hole."
